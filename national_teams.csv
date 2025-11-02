@@ -1,0 +1,34 @@
+id,name,code,image_path,country_id,national_team,updated_at
+1,Pakistan,PAK,https://cdn.sportmonks.com/images/cricket/teams/1/1.png,190324,True,2018-11-29 11:47:20+00:00
+10,India,IND,https://cdn.sportmonks.com/images/cricket/teams/10/10.png,190324,True,2018-11-29 11:47:20+00:00
+36,Australia,AUS,https://cdn.sportmonks.com/images/cricket/teams/4/36.png,190324,True,2018-11-29 11:47:20+00:00
+37,Bangladesh,BGD,https://cdn.sportmonks.com/images/cricket/teams/5/37.png,190324,True,2018-11-29 11:47:20+00:00
+38,England,ENG,https://cdn.sportmonks.com/images/cricket/teams/6/38.png,190324,True,2019-01-29 11:07:04+00:00
+39,Sri Lanka,LKA,https://cdn.sportmonks.com/images/cricket/teams/7/39.png,190324,True,2019-08-31 12:20:09+00:00
+40,South Africa,ZAF,https://cdn.sportmonks.com/images/cricket/teams/8/40.png,190324,True,2019-08-31 12:31:16+00:00
+41,Zimbabwe,ZIM,https://cdn.sportmonks.com/images/cricket/teams/9/41.png,190324,True,2019-06-17 14:45:03+00:00
+42,New Zealand,NZL,https://cdn.sportmonks.com/images/cricket/teams/10/42.png,190324,True,2019-08-31 12:32:06+00:00
+43,West Indies,WI,https://cdn.sportmonks.com/images/cricket/teams/11/43.png,190324,True,2018-11-29 11:47:20+00:00
+44,Scotland,SCO,https://cdn.sportmonks.com/images/cricket/teams/12/44.png,190324,True,2019-02-13 16:25:03+00:00
+45,United Arab Emirates,UAE,https://cdn.sportmonks.com/images/cricket/teams/13/45.png,190324,True,2019-10-28 18:35:02+00:00
+46,Afghanistan,AFG,https://cdn.sportmonks.com/images/cricket/teams/14/46.png,190324,True,2019-02-19 06:30:02+00:00
+100,Ireland,IRE,https://cdn.sportmonks.com/images/cricket/teams/4/100.png,190324,True,2019-02-08 11:22:03+00:00
+115,Hong Kong,HK,https://cdn.sportmonks.com/images/cricket/teams/19/115.png,64306,True,2019-10-30 06:40:02+00:00
+140,Canada,CAN,https://cdn.sportmonks.com/images/cricket/teams/12/140.png,190324,True,2019-11-05 09:22:02+00:00
+143,Kenya,KEN,https://cdn.sportmonks.com/images/cricket/teams/15/143.png,190324,True,2018-11-13 21:14:56+00:00
+146,Netherlands,NLD,https://cdn.sportmonks.com/images/cricket/teams/18/146.png,190324,True,2019-02-13 16:25:02+00:00
+152,Nepal,NPL,https://cdn.sportmonks.com/images/cricket/teams/24/152.png,190324,True,2020-02-08 15:54:07+00:00
+155,Oman,OMN,https://cdn.sportmonks.com/images/cricket/teams/27/155.png,190324,True,2019-02-08 11:22:03+00:00
+326,Germany,DEU,https://cdn.sportmonks.com/images/cricket/teams/6/326.png,190324,True,2021-06-21 13:12:45+00:00
+329,Italy,ITA,https://cdn.sportmonks.com/images/cricket/teams/9/329.png,251,True,2019-04-03 11:09:15+00:00
+402,Malaysia,MYS,https://cdn.sportmonks.com/images/cricket/teams/18/402.png,190324,True,2020-02-20 11:23:02+00:00
+420,Kuwait,KWT,https://cdn.sportmonks.com/images/cricket/teams/4/420.png,21462,True,2019-07-05 21:58:31+00:00
+423,Qatar,QAT,https://cdn.sportmonks.com/images/cricket/teams/7/423.png,74505,True,2020-02-12 09:44:02+00:00
+483,United States of America,USA,https://cdn.sportmonks.com/images/cricket/teams/3/483.png,190324,True,2019-08-28 14:40:17+00:00
+489,Austria,AUT,https://cdn.sportmonks.com/images/cricket/teams/9/489.png,190324,True,2019-08-27 18:24:00+00:00
+492,Czech Republic,CZE,https://cdn.sportmonks.com/images/cricket/teams/12/492.png,190324,True,2019-08-27 18:24:53+00:00
+495,Luxembourg,LUX,https://cdn.sportmonks.com/images/cricket/teams/15/495.png,190324,True,2019-08-27 18:26:28+00:00
+498,Turkey,TUR,https://cdn.sportmonks.com/images/cricket/teams/18/498.png,190324,True,2019-08-27 18:27:20+00:00
+501,Russia,RUS,https://cdn.sportmonks.com/images/cricket/teams/21/501.png,190324,True,2019-08-27 18:31:20+00:00
+552,Vanuatu,VUT,https://cdn.sportmonks.com/images/cricket/teams/8/552.png,190324,True,2019-09-27 16:54:33+00:00
+561,Gibraltar,GIB,https://cdn.sportmonks.com/images/cricket/teams/17/561.png,190324,True,2019-10-04 18:26:51+00:00
